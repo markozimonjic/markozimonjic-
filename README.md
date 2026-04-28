@@ -11,9 +11,9 @@ I design and build production-grade backend systems - REST APIs, microservices, 
 **Languages:** Java, Kotlin, SQL, JavaScript  
 **Backend:** Spring Boot, Spring Cloud, Hibernate / JPA, REST, GraphQL  
 **Databases:** PostgreSQL, MySQL, MongoDB, Redis  
-**Messaging:** Apache Kafka, RabbitMQ  
-**Cloud & DevOps:** AWS, Docker, Kubernetes, Jenkins, GitHub Actions  
-**Testing:** JUnit, Mockito, Testcontainers  
+**Messaging:** RabbitMQ  
+**Cloud & DevOps:** Docker, Kubernetes, Jenkins  
+**Testing:** JUnit, Mockito  
 **Tools:** Maven, Gradle, Swagger / OpenAPI, Git
 
 ---
