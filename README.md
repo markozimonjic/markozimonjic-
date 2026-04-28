@@ -2,7 +2,7 @@
 
 **Senior Java Backend Developer** based in Belgrade, Serbia.
 
-I design and build production-grade backend systems — REST APIs, microservices, and event-driven services — with a focus on clean architecture, performance, and maintainability. 5+ years of experience delivering software for clients across telco, fintech, and enterprise domains.
+I design and build production-grade backend systems - REST APIs, microservices, and event-driven services - with a focus on clean architecture, performance, and maintainability. 5+ years of experience delivering software for clients across telco, fintech, and enterprise domains.
 
 ---
 
@@ -20,7 +20,7 @@ I design and build production-grade backend systems — REST APIs, microservices
 
 #### 🚀 Featured
 
-- 🌐 **[Portfolio Website](https://markozimonjic.github.io/marko-zimonjic-portfolio/)** — projects, experience, and contact
+- 🌐 **[Portfolio Website](https://markozimonjic.github.io/marko-zimonjic-portfolio/)** - projects, experience, and contact
 
 ---
 
@@ -35,4 +35,4 @@ I design and build production-grade backend systems — REST APIs, microservices
 
 - 💼 **LinkedIn:** [linkedin.com/in/markozimonjic](https://www.linkedin.com/in/marko-zimonjic/)
 - 📧 **Email:** marko.zimonjic@hotmail.com
-- 📍 **Belgrade, Serbia** — open to remote and hybrid roles
+- 📍 **Belgrade, Serbia** - open to remote and hybrid roles
