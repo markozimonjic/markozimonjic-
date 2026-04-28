@@ -33,6 +33,6 @@ I design and build production-grade backend systems — REST APIs, microservices
 
 #### 📫 Contact
 
-- 💼 **LinkedIn:** [linkedin.com/in/markozimonjic]([https://www.linkedin.com/in/marko-zimonjic/])
+- 💼 **LinkedIn:** [linkedin.com/in/markozimonjic](https://www.linkedin.com/in/marko-zimonjic/)
 - 📧 **Email:** marko.zimonjic@hotmail.com
 - 📍 **Belgrade, Serbia** — open to remote and hybrid roles
